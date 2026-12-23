@@ -1,0 +1,2 @@
+$ python3 sweep.py
+SWEEP 2026-12-23: feed=remoteok rows=101 new=0 -> /home/syw1516/workspace/agent_jobs/openclaw_challenge/r2_workshop/order-sentry/leads/2026-12-23.json

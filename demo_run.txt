@@ -1,0 +1,14 @@
+$ python3 sweep.py   # first run of the day
+SWEEP 2026-12-23: feed=remoteok rows=101 new=59 -> /home/syw1516/workspace/agent_jobs/openclaw_challenge/r2_workshop/order-sentry/leads/2026-12-23.json
+
+$ python3 sweep.py   # re-run — dedupe keeps each lead exactly once
+SWEEP 2026-12-23: feed=remoteok rows=101 new=0 -> /home/syw1516/workspace/agent_jobs/openclaw_challenge/r2_workshop/order-sentry/leads/2026-12-23.json
+
+$ ls leads/
+2026-12-23.json
+
+$ python3 show_today.py
+59 new leads today, e.g.
+  Staff Software Engineer (Go), Security Platform: S | GitLab | Europe
+  Staff Software Engineer - Procurement Integrations | agiloft | US Only
+  Incident and Security Operations Lead | Xsolla | Canada Only
